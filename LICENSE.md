@@ -1,0 +1,1 @@
+By clicking Confirm, you authorize Juan valentine sermeno  to debit your Stripe account balance for any amount owed for recurring charges arising from your use of Juan valentine sermeno 's services, pursuant to Juan valentine sermeno 's website and terms.
